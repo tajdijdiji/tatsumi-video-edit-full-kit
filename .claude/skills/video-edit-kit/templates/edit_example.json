@@ -1,0 +1,26 @@
+{
+  "output": "out/final.mp4",
+  "size": "1920x1080",
+  "fps": 30,
+  "crf": 21,
+  "fade_video": false,
+  "clips": [
+    { "src": "raw/talk.mp4",  "in": 0.00, "out": 4.18,  "caption": "動画編集を丸投げする方法" },
+    { "src": "raw/broll.mp4", "in": 0.50, "out": 3.00,  "caption": "縦の素材も黒帯で収めます" },
+    { "src": "raw/talk.mp4",  "in": 5.31, "out": 8.59,  "caption": "指示書を1枚書くだけ" },
+    { "src": "raw/talk.mp4",  "in": 9.55, "out": 11.12, "caption": "" }
+  ],
+  "srt": null,
+  "telops": [
+    { "text": "編集は丸投げできる", "start": 0.2, "end": 2.8, "pos": "top" },
+    { "text": "指示書1枚", "start": 7.2, "end": 9.5, "pos": "center", "color": "white" }
+  ],
+  "bgm": { "src": "bgm/bgm.mp3", "volume": 0.10, "fade_out": 2, "loudnorm": true },
+  "sfx": [
+    { "src": "se/pop.wav",    "at": 0.2, "volume": 0.5 },
+    { "src": "se/whoosh.wav", "at": 4.0, "volume": 0.4 },
+    { "src": "se/ding.wav",   "at": 7.2, "volume": 0.4 }
+  ],
+  "thumbnail": { "src": "raw/talk.mp4", "at": 2.0, "text": "動画編集を丸投げ", "out": "out/thumbnail.png" },
+  "font": null
+}

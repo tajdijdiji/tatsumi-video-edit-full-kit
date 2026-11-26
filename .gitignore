@@ -1,0 +1,24 @@
+# 鍵・個人設定
+.env
+.env.*
+.mcp.json
+.claude/settings.local.json
+# 素材と出力物（動画・音声は大きいのでリポジトリに入れない）
+out/
+raw/
+bgm/
+*.mp4
+*.mov
+*.m4v
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.srt
+edit_report.md
+# OS・Python
+.DS_Store
+__pycache__/
+*.pyc
+se/
+*.png
